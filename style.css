@@ -1,0 +1,18 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+    margin:0;
+    text-align: center;
+}
+header {
+    background-color: darkred;
+    color:white;
+    padding: 25px;
+}
+nav {
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
