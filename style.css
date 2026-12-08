@@ -16,3 +16,42 @@ nav {
     justify-content: center;
     gap: 25px;
 }
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+h2 {
+    color: darkred;
+}
+
+p {
+    font-size: 17px;
+    margin: 20px;
+    line-height: 1.5;
+}
+
+img {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 250px;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
