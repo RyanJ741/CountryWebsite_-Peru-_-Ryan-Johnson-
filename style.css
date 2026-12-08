@@ -55,3 +55,14 @@ img {
 .gallery img:hover {
     transform: scale(1.1);
 }
+.pictures {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+.pictures img {
+    width: 300px;
+    border-radius: 10px;
+}
