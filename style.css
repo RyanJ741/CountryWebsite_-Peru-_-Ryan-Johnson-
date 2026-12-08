@@ -19,6 +19,8 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
+    font-weight: bold;
+
 }
 
 nav a:hover {
