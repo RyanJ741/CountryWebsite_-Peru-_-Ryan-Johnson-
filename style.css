@@ -114,4 +114,44 @@ footer {
     padding: 10px;
     border: 2px solid darkred;
     border-radius: 10px;
+}   
+    
+    
+
+    /* Footer */
+footer {
+    background-color: darkred;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+}
+    /* Outside Video Box */
+.video-box {
+    background-color: beige;
+    border: 3px solid darkred;
+    border-radius: 15px;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Inside Video Box */
+.video {
+    background-color: lightseagreen;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* Video Size */
+.video iframe {
+    width: 80%;
+    height: 350px;
+    border: none;
+    border-radius: 10px;
 }
