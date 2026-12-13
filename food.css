@@ -48,3 +48,12 @@ body {
 .food-card:hover {
     background-color: #ffe2b8;
 }
+
+.food-card img {
+    width: 85%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 10px auto;
+    display: block;
+}
