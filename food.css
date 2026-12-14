@@ -54,3 +54,48 @@
 .food-card:hover {
     background-color: #d78a17;
 }
+    .food-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    margin: 20px;
+}
+
+.food-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0;
+}
+
+.food-card {
+    width: auto;
+    box-sizing: border-box;
+}
+
+.food-extra {
+    background-color: #7b1e1e;
+    color: white;
+    padding: 30px;
+    border: 4px solid #d4a017;
+    border-radius: 20px;
+    min-height: 500px;
+    line-height: 1.7;
+}
+
+.food-extra h2 {
+    color: #ffd166;
+    text-align: center;
+    font-size: 26px;
+}
+
+.food-extra h3 {
+    color: #ffd166;
+    border-bottom: 2px solid #d4a017;
+    padding-bottom: 5px;
+}
+
+.food-extra li {
+    margin: 10px;
+}
