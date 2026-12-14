@@ -1,4 +1,3 @@
-/* Food Page */
 .food-intro {
     background-color: #fff1dc;
     padding: 20px;
@@ -6,41 +5,48 @@
     width: 80%;
     text-align: center;
     border-radius: 12px;
-    font-size: 16px;
 }
-  .food-container {
+
+/* Food pictures and boxes */
+.food-container {
     display: flex;
     justify-content: space-around;
-    align-items: flex-start;
     gap: 20px;
     margin: 30px;
 }
 
+/* Each food box */
 .food-card {
-    width: 30%;
-    text-align: center;
     background-color: white;
+    width: 30%;
     padding: 15px;
-    border: 2px solid orange;
+    border: 2px solid rgb(13, 140, 142);
     border-radius: 15px;
+    text-align: center;
 }
 
+/* Food pictures */
 .food-card img {
     width: 150px;
     height: 100px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
 }
 
+/* Food names */
 .food-card h3 {
-    color: darkred;
+    color: rgb(188, 25, 161);
     font-size: 20px;
 }
 
+/* Food descriptions */
 .food-card p {
-    color: brown;
+    color: rgb(160, 69, 12);
     font-size: 15px;
-    line-height: 1.5;
 }
 
+
 .food-card:hover {
-    background-color: #fff1dc;
+    background-color: #d78a17;
 }
