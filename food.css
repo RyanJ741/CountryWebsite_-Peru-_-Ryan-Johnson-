@@ -29,9 +29,13 @@
 .food-card img {
     width: 150px;
     height: 100px;
+    object-fit: cover;
     display: block;
     margin: auto;
+    border: 3px solid orange;
+    padding: 5px;
     border-radius: 10px;
+    background-color: #fff1dc;
 }
 
 /* Food names */
