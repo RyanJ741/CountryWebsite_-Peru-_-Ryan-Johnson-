@@ -1,101 +1,87 @@
-.food-intro {
-    background-color: #fff1dc;
-    padding: 20px;
-    margin: 25px auto;
-    width: 80%;
-    text-align: center;
-    border-radius: 12px;
-}
 
-/* Food pictures and boxes */
-.food-container {
+/* Main layout */
+.food-layout {
     display: flex;
-    justify-content: space-around;
+    flex-direction: row;
     gap: 20px;
-    margin: 30px;
+    margin: 20px;
+    align-items: flex-start;
 }
 
-/* Each food box */
+/* Pictures on the left */
+.food-container {
+    flex: 2;
+    background-color: lightblue;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* Title above left pictures */
+.food-container::before {
+    content: "Your food pictures";
+    font-size: 20px;
+    color: black;
+}
+
+/* Left picture boxes */
+.food-container .box {
+    width: 100%;
+    background-color: #83b8c9;
+    padding: 10px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Pictures on the right */
+.food-right {
+    flex: 3;
+    background-color: #ffe0b2;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* Food cards */
 .food-card {
-    background-color: white;
-    width: 30%;
-    padding: 15px;
-    border: 2px solid rgb(13, 140, 142);
-    border-radius: 15px;
+    background-color: #fff3e0;
+    padding: 10px;
+    border: 2px solid darkorange;
+    border-radius: 10px;
     text-align: center;
+    box-sizing: border-box;
 }
 
-/* Food pictures */
+/* Pictures */
 .food-card img {
     width: 150px;
     height: 100px;
     object-fit: cover;
-    display: block;
-    margin: auto;
     border: 3px solid orange;
-    padding: 5px;
     border-radius: 10px;
-    background-color: #fff1dc;
 }
 
 /* Food names */
 .food-card h3 {
-    color: rgb(188, 25, 161);
+    color: #173d4b;
     font-size: 20px;
 }
 
 /* Food descriptions */
 .food-card p {
-    color: rgb(160, 69, 12);
+    color: #173d4b;
     font-size: 15px;
 }
 
-
+/* Hover effect */
 .food-card:hover {
-    background-color: #d78a17;
-}
-    .food-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    align-items: start;
-    margin: 20px;
-}
-
-.food-container {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    margin: 0;
-}
-
-.food-card {
-    width: auto;
-    box-sizing: border-box;
-}
-
-.food-extra {
-    background-color: #7b1e1e;
-    color: white;
-    padding: 30px;
-    border: 4px solid #d4a017;
-    border-radius: 20px;
-    min-height: 500px;
-    line-height: 1.7;
-}
-
-.food-extra h2 {
-    color: #ffd166;
-    text-align: center;
-    font-size: 26px;
-}
-
-.food-extra h3 {
-    color: #ffd166;
-    border-bottom: 2px solid #d4a017;
-    padding-bottom: 5px;
-}
-
-.food-extra li {
-    margin: 10px;
+    background-color: #6daabd;
 }
