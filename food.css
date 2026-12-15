@@ -23,7 +23,7 @@
 
 /* Title above left pictures */
 .food-container::before {
-    content: "Your food pictures";
+    content: "Best Peru Cuisine";
     font-size: 20px;
     color: black;
 }
@@ -65,7 +65,7 @@
     width: 500px;
     height: 350px;
     object-fit: cover;
-    border: 3px solid orange;
+    border: 3px solid rgb(214, 141, 5);
     border-radius: 10px;
 }
 
@@ -85,4 +85,25 @@
 /* Hover effect */
 .food-card:hover {
     background-color: #6daabd;
+}
+    .food-video {
+    background-color: #fff3e0;
+    border: 2px solid darkorange;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.food-video h3 {
+    color: #173d4b;
+    font-size: 20px;
+}
+
+.food-video iframe {
+    width: 90%;
+    height: 250px;
+    border: 3px solid orange;
+    border-radius: 10px;
 }
