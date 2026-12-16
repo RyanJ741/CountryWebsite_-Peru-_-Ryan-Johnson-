@@ -1,7 +1,6 @@
-/* Introduction box */
+/* Gallery introduction */
 .landmark-intro {
     background-color: lightgreen;
-    color: darkgreen;
     padding: 20px;
     margin: 20px auto;
     width: 80%;
@@ -10,15 +9,16 @@
     border-radius: 10px;
 }
 
-/* Picture boxes */
+/* Gallery layout */
 .landmark-container {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     gap: 20px;
     margin: 20px;
+    flex-wrap: wrap;
 }
 
-/* Each landmark box */
+/* Picture boxes */
 .landmark-card {
     background-color: beige;
     width: 30%;
@@ -28,28 +28,23 @@
     text-align: center;
 }
 
-/* Pictures */
+/* Gallery pictures */
 .landmark-card img {
     width: 100%;
-    height: 200px;
+    height: 220px;
     object-fit: cover;
     border: 2px solid darkgreen;
     border-radius: 10px;
 }
 
-/* Landmark titles */
+/* Picture names */
 .landmark-card h3 {
     color: darkgreen;
-    font-size: 22px;
+    font-size: 20px;
 }
 
-/* Information */
-.landmark-card p {
-    color: brown;
-    font-size: 16px;
-}
-
-/* When the mouse is over a box */
+/* Hover effect */
 .landmark-card:hover {
     background-color: lightgreen;
 }
+
